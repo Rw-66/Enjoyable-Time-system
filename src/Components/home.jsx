@@ -37,19 +37,19 @@ function Home() {
                <Card.Body>              
                  <Form>
       <Form.Group className="mb-3" controlId="exampleForm.ControlInput1" style={{alignItems:"center",display:"flex",flexDirection:"column"}}>
-        <Form.Label className='animate__animated animate__slideInUp' style={{color:"white",fontSize:"40px",position:"relative",top:"-50px"}}>ادخل اسمك</Form.Label>
+        <Form.Label className='animate__animated animate__slideInUp' style={{color:"white",fontSize:"clamp(22px,5vw,40px)",position:"relative",top:"-30px",width:"100%",textAlign:"center"}}>ادخل اسمك</Form.Label>
         <Form.Control type="email" 
         className='animate__animated animate__slideInUp'
         placeholder="ادخل اسمك"  value={name} 
         onChange={(e)=>setName(e.target.value)}  
-        style={{fontSize:"20px",position:"relative",top:"-30px"}} />
+        style={{fontSize:"clamp(16px,3vw,20px)",position:"relative",top:"-20px",width:'100%'}} />
       </Form.Group>
       <Button size="lg" 
       type='submit'
       className='animate__animated animate__slideInUp'
       onClick={handleSubmit}
       active 
-      style={{backgroundColor:"#F2DACE",color:"black",fontSize:"20px",border:"none",borderRadius:"60px",width:"200px",position:"relative",bottom:"20px",left:"-30px",fontWeight:"bold",}}>
+      style={{backgroundColor:"#F2DACE",color:"black",fontSize:"20px",border:"none",borderRadius:"60px",width:"100%",position:"relative",fontWeight:"bold",maxWidth:"200px"}}>
         إرسال
       </Button>
     </Form>
