@@ -1,0 +1,59 @@
+html, body, #root {
+    width: 100%;
+    min-height: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+
+.home-page{
+    background-color: #F2DACE !important;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.main-card1{
+    background-color: #C98FA1 !important;
+    width:100%;
+    max-width: 750px;
+    height: auto;
+    min-height: 400px;
+    display: block;
+    
+   
+}
+
+.title1{
+    margin-top: 100px !important;
+    margin-left: 30px;
+}
+
+.question-label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.radio-option {
+    display: inline-flex !important;
+    margin-left: 20px;
+    align-items: center;
+    gap:5px;
+    color:#4D2637;
+}
+
+.home-icon{
+    width: 45px;
+    height: 45px;
+    background-color: #7C0E44;
+    color: white;
+    border-radius: 10px;
+    font-size: 23px;
+    padding: 2px;
+    padding-right: 10px;
+}

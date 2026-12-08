@@ -1,0 +1,49 @@
+html, body, #root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+
+.home-page{
+    background-color: #F2DACE !important;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+
+.form-section{
+    background-color: #7C0E44 !important;
+    display: flex;
+    align-items: center;
+   
+}
+
+.image-section {
+    background-color:#AA5E79 ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.main-card {
+    width: 90%;
+    max-width: 750px;
+    min-height: 350px !important;
+    overflow: hidden;
+    border: none !important;
+    display: flex;
+    margin-top:60px;
+}
+
+.main-card .row {
+    flex: 1;
+}
