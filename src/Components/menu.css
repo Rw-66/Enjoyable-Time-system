@@ -45,3 +45,27 @@
     outline: 2px solid white;
     outline-offset: 3px;
 }
+
+@media (max-width: 600px) {
+    .menu1 {
+        width: 96%;
+        padding: 10px 5px;
+        gap: 5px;
+        justify-content: space-around;
+        box-sizing: border-box;
+    }
+
+    .items {
+        font-size: 10px;
+        gap: 4px;
+        padding: 3px;
+    }
+
+    .items svg {
+        font-size: 18px;
+    }
+
+    .items strong {
+        font-size: 16px;
+    }
+}
